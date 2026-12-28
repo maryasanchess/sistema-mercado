@@ -1,0 +1,7 @@
+# banco de dados, backups e senhas ficam fora do git
+mercado_servidor/dados/
+__pycache__/
+*.pyc
+*.db
+*.db-wal
+*.db-shm
